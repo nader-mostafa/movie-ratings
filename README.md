@@ -151,8 +151,8 @@ movie-ratings-prediction-insights/
 ├── raw/                                   # Original Kaggle files, not modified
 │   ├── tmdb_5000_movies.csv
 │   └── tmdb_5000_credits.csv
-├── processed/
-│   └── tmdb_movies_clean.csv              # Clean dataset (4,741 rows x 22 columns)
+├── cleaning/
+│   └── movies_clean.csv              # Clean dataset (4,741 rows x 22 columns)
 ├── movie_ratings_step1_cleaning.ipynb     # Step 1: data understanding and cleaning
 ├── requirements.txt
 ├── .gitignore
@@ -188,7 +188,7 @@ It also runs in Google Colab: upload the notebook together with the `raw/` and `
 
 | # | Member | Role |
 |---|--------|------|
-| 1 | Nader Mostafa | _add role_ |
+| 1 | Nader Mostafa | Cleaning |
 | 2 | Youssef Ibrahim | _add role_ |
 | 3 | Youssef Ehab | _add role_ |
 | 4 | Hana Hamam | _add role_ |
